@@ -222,7 +222,7 @@ export class ExpandableDeviceMenuItem extends PopupSubMenuMenuItem {
     addNewRowWithItems(items: St.Widget[]): St.BoxLayout {
         const box = new St.BoxLayout({
             style_class: "popup-menu-item",
-            vertical: false
+            orientation: Clutter.Orientation.HORIZONTAL
         });
         for (const item of items) {
             box.add_child(item);
